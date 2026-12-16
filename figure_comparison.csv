@@ -1,0 +1,3 @@
+figure,panel,bars_in_figure,table_s2_values,reproduced_values,bars_within_tolerance,reproduced_values_within_tolerance,bars_within_tolerance_lenient,tolerance,median_bar_minus_table,largest_abs_diff
+Figure 4,Main dataset,200,200,200,194,194,200,+/-0.5 accuracy points,-0.09,88.30
+Figure 4,Validation dataset,200,200,200,190,190,200,+/-0.5 accuracy points,-0.20,9.48
