@@ -382,6 +382,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated (exact) and diff for every cell |
 | `checks.py` | checks that need no generator: precision, ranges, the Results text, Table S3, Figure 4 counts |
 | `make_overlays.py` | reads the Figure 4 bars from the article PDF (in `sources/`), writes `figure4_bars.csv`, `figure_comparison.csv` and `overlays/` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure4_bars.csv`, `figure_comparison.csv` | every Figure 4 bar read against its Table S2 value; counts per panel |
 | `overlays/` | Figure 4 with the Table S2 values drawn on top, one image per panel |
 | `requirements.txt` | Python packages |
@@ -394,7 +395,7 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 octave --no-gui --quiet replay.m
-python make_overlays.py   # needs sources/10.3390--biology11050700.pdf
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
